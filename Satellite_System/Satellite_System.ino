@@ -4,6 +4,7 @@
 void setup() {
   // put your setup code here, to run once:
   Serial.begin(115200);
+  led_setup();
   if (set_up_SAT() == 0) return;
 }
 

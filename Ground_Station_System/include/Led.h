@@ -9,6 +9,10 @@ extern uint8_t num_leds;
 
 extern Adafruit_NeoPixel NeoPixel;
 
+extern uint32_t white;
+extern uint32_t Blue;
+extern uint32_t Gold;
+
 void led_setup( void );
 
 int led_Safe(int debug);
