@@ -169,7 +169,7 @@ void commhand(command_t *c ) {
 }
 */
 
-
+// only called mock as it really only returns num values rather then do anything directly 
 int commhand_mock(command_t *c){
         
     switch(c->cmd) {
