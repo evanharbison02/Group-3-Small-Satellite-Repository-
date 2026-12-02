@@ -2,7 +2,7 @@
 
 // use this to select the number of leds that we have on the satellite 
 uint8_t NeoPixel_Pin = 13;
-uint8_t num_leds = 4;
+uint8_t num_leds = 6;
 
 Adafruit_NeoPixel NeoPixel(num_leds, NeoPixel_Pin, NEO_GRB + NEO_KHZ800);
 
@@ -21,7 +21,7 @@ void led_setup( void ){
 int led_Safe(int debug){
     if (debug == 1) Serial.println("In Safe mode");
 
-    for (int i = 0; i < NumPixels; i++) {
+    for (int i = 0; i < num_leds; i++) {
         NeoPixel.clear();
         NeoPixel.setPixelColor(i, White);
         NeoPixel.show();
@@ -35,7 +35,7 @@ int led_Safe(int debug){
 int led_Standby(int debug){
     if (debug == 1) Serial.println("In StandBy mode");
 
-    NeoPixel.fill(Blue, 0, NumPixels);
+    NeoPixel.fill(Blue, 0, num_leds);
     NeoPixel.show();
 
     delay(3000);
@@ -46,10 +46,10 @@ int led_Standby(int debug){
 }
 
 int led_Science(int debug){
-    // place the led order for Science mode
+    // print mode when in debug mode 
     if (debug == 1) Serial.println("In Science mode");
     NeoPixel.setBrightness(255);
-    NeoPixel.fill(Gold, 0, NumPixels);
+    NeoPixel.fill(Gold, 0, num_leds);
     NeoPixel.show();
 
     delay(3000);
