@@ -80,7 +80,7 @@ int set_mode(uint8_t mode){
         case ARG_SCIENCE: 
             // run Science led order
             return led_Science(debug);
-        defult: return -1;
+        default: return -1;
 
     }    
 }
