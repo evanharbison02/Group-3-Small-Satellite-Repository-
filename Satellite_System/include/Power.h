@@ -64,20 +64,6 @@ int set_up_INA219( void );
 void take_measurment( int flag );
 
 /**
- * @brief Estimates the state of charge using a ratio-based update.
- *
- * Takes a new measurement, then subtracts the charge used since the last
- * call from #SoC. The result is clamped to the range [0.0, 1.0].
- *
- * @return The updated state of charge as a fraction (0.0 to 1.0).
- *
- * @note This implementation is marked as needing rework. See
- *       get_curr_SoC2() for a version with consistent unit conversion.
- * @see get_curr_SoC2()
- */
-float get_curr_SoC( void );
-
-/**
  * @brief Estimates the state of charge using coulomb counting.
  *
  * Takes a new measurement, converts current (mA) and elapsed time (ms) into
@@ -87,9 +73,8 @@ float get_curr_SoC( void );
  * @return The updated state of charge as a fraction (0.0 to 1.0).
  *
  * @note Handles millis() rollover through unsigned subtraction.
- * @see get_curr_SoC()
  */
-float get_curr_SoC2( void );
+float get_curr_SoC( void );
 
 
 #endif

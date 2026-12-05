@@ -3,6 +3,7 @@
 
 #include "include/Types.h"
 
+
 const char boot_logo[] = "\n"
 "              .                       ·             .     |         ․                 .        _.oo.     *\n"
 "  *               .          •                           -0-            _.u[[/;:,.         .odMMMMMM'         .            o\n"
@@ -20,14 +21,5 @@ const char boot_logo[] = "\n"
 " ·                                    ․               YMMMUP^           .           °             .               .\n"
 "        ·            °         o              .        ^^        *             .           .              °             .\n"
 "\n";
-/*
-typedef struct {
-    origin_id file;
-    uint8_t error_index;  
-}error_t;
-
-*/
-
-
 
 #endif

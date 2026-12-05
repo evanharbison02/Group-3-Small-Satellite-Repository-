@@ -63,30 +63,8 @@ void take_measurment( int flag ){
 
 }   
 
+// The robot helped me with this one 
 float get_curr_SoC( void ){
-
-    // take new reading to update values 
-    take_measurment(0);
-    
-    // may not be needed, but what to leave it so that I can save the og current_mA value 
-    float i = current_mA;
-    
-    unsigned long now = millis();
-    unsigned long DT_S = now - last_time;
-    last_time = now; 
-    
-    // need rework 
-    SoC = SoC - (i * DT_S) / q_capacity;
-
-    // will allow the SoC value to returned within 1.0 and 0.0 
-    if( SoC > 1.0 ) return SoC = 1.0;
-    else if( SoC < 0.0) return SoC = 0.0;
-    else return SoC;
-
-}
-
-// given to me by the robot 
-float get_curr_SoC2( void ){
     take_measurment(0);
 
     unsigned long now = millis();

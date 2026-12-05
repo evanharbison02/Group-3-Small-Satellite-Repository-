@@ -129,6 +129,7 @@ void commhand(command_t *c ) {
                 Serial.println("ERROR: invalid axis"); 
                 break; 
             }
+            // will need to be change for Spring 2027 as we will not use Magnetorquers     
             //Magnetorquer* mag = findMag((int)c->arg1);
             /*
             if (!mag) { 
