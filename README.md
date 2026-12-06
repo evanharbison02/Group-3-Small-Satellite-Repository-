@@ -9,6 +9,8 @@ It's publicly viewable for anyone looking for inspiration when writing their own
 
 Zenith would like to extend our thanks to the [WVU School of Art and Design] for their partnership and for designing our professional team logo. Their creativity and talent helped give our team an identity we’re excited to represent
 
+There
+
 [wiki]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki
 [CubeSat standards]:https://www.cubesat.org/cubesatinfo
 [WVU School of Art and Design]:https://creativeartsandmedia.wvu.edu/school-of-art-and-design
