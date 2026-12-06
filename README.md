@@ -11,6 +11,8 @@ Zenith would like to extend our thanks to the [WVU School of Art and Design] for
 
 Hello
 
+There
+
 [wiki]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki
 [CubeSat standards]:https://www.cubesat.org/cubesatinfo
 [WVU School of Art and Design]:https://creativeartsandmedia.wvu.edu/school-of-art-and-design
